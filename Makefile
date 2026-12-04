@@ -1,2 +1,2 @@
 all:
-	g++ main.cpp
+	g++ Duel.cpp
